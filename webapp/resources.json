@@ -1,0 +1,289 @@
+{
+    "resources": [
+        {
+            "name": "Component-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "Component-preload.js",
+            "merged": true
+        },
+        {
+            "name": "Component.js"
+        },
+        {
+            "name": "components/isComboBox-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "components/isComboBox.js"
+        },
+        {
+            "name": "controller/Main-dbg.controller.js",
+            "isDebug": true
+        },
+        {
+            "name": "controller/Main.controller.js"
+        },
+        {
+            "name": "css/style-dbg.css",
+            "isDebug": true
+        },
+        {
+            "name": "css/style.css"
+        },
+        {
+            "name": "di.code-validation.core_issues.json"
+        },
+        {
+            "name": "extended_runnable_file.html"
+        },
+        {
+            "name": "fioriHtmlRunner.html"
+        },
+        {
+            "name": "i18n/i18n.properties",
+            "raw": "i18n/i18n.properties"
+        },
+        {
+            "name": "img/TRANSBA.png"
+        },
+        {
+            "name": "img/TRANSENER.png"
+        },
+        {
+            "name": "index.html"
+        },
+        {
+            "name": "manifest.json"
+        },
+        {
+            "name": "model/models-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "model/models.js"
+        },
+        {
+            "name": "neo-app.json"
+        },
+        {
+            "name": "services/AlcanceServices-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "services/AlcanceServices.js"
+        },
+        {
+            "name": "services/EmpresaServices-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "services/EmpresaServices.js"
+        },
+        {
+            "name": "services/EquiposServices-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "services/EquiposServices.js"
+        },
+        {
+            "name": "services/EstacionesServices-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "services/EstacionesServices.js"
+        },
+        {
+            "name": "services/FirmasUsuariosServices-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "services/FirmasUsuariosServices.js"
+        },
+        {
+            "name": "services/LimitacionTecnicaServices-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "services/LimitacionTecnicaServices.js"
+        },
+        {
+            "name": "services/TiposServices-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "services/TiposServices.js"
+        },
+        {
+            "name": "services/UserService-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "services/UserService.js"
+        },
+        {
+            "name": "services/oDataServices-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "services/oDataServices.js"
+        },
+        {
+            "name": "services/oDataServices2-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "services/oDataServices2.js"
+        },
+        {
+            "name": "services/oDataServices3-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "services/oDataServices3.js"
+        },
+        {
+            "name": "tmp/Component-preload.js",
+            "merged": true
+        },
+        {
+            "name": "tmp/Component.js"
+        },
+        {
+            "name": "tmp/components/isComboBox.js"
+        },
+        {
+            "name": "tmp/controller/Main.controller.js"
+        },
+        {
+            "name": "tmp/css/style.css"
+        },
+        {
+            "name": "tmp/extended_runnable_file.html"
+        },
+        {
+            "name": "tmp/fioriHtmlRunner.html"
+        },
+        {
+            "name": "tmp/i18n/i18n.properties",
+            "raw": "i18n/i18n.properties"
+        },
+        {
+            "name": "tmp/img/TRANSBA.png"
+        },
+        {
+            "name": "tmp/img/TRANSENER.png"
+        },
+        {
+            "name": "tmp/index.html"
+        },
+        {
+            "name": "tmp/manifest.json"
+        },
+        {
+            "name": "tmp/model/models.js"
+        },
+        {
+            "name": "tmp/services/AlcanceServices.js"
+        },
+        {
+            "name": "tmp/services/EmpresaServices.js"
+        },
+        {
+            "name": "tmp/services/EquiposServices.js"
+        },
+        {
+            "name": "tmp/services/EstacionesServices.js"
+        },
+        {
+            "name": "tmp/services/FirmasUsuariosServices.js"
+        },
+        {
+            "name": "tmp/services/LimitacionTecnicaServices.js"
+        },
+        {
+            "name": "tmp/services/TiposServices.js"
+        },
+        {
+            "name": "tmp/services/UserService.js"
+        },
+        {
+            "name": "tmp/services/oDataServices.js"
+        },
+        {
+            "name": "tmp/services/oDataServices2.js"
+        },
+        {
+            "name": "tmp/services/oDataServices3.js"
+        },
+        {
+            "name": "tmp/utils/MessageBoxHelper.js"
+        },
+        {
+            "name": "tmp/view/Main.view.xml"
+        },
+        {
+            "name": "tmp-dbg/Component.js"
+        },
+        {
+            "name": "tmp-dbg/components/isComboBox.js"
+        },
+        {
+            "name": "tmp-dbg/controller/Main.controller.js"
+        },
+        {
+            "name": "tmp-dbg/css/style.css"
+        },
+        {
+            "name": "tmp-dbg/model/models.js"
+        },
+        {
+            "name": "tmp-dbg/services/AlcanceServices.js"
+        },
+        {
+            "name": "tmp-dbg/services/EmpresaServices.js"
+        },
+        {
+            "name": "tmp-dbg/services/EquiposServices.js"
+        },
+        {
+            "name": "tmp-dbg/services/EstacionesServices.js"
+        },
+        {
+            "name": "tmp-dbg/services/FirmasUsuariosServices.js"
+        },
+        {
+            "name": "tmp-dbg/services/LimitacionTecnicaServices.js"
+        },
+        {
+            "name": "tmp-dbg/services/TiposServices.js"
+        },
+        {
+            "name": "tmp-dbg/services/UserService.js"
+        },
+        {
+            "name": "tmp-dbg/services/oDataServices.js"
+        },
+        {
+            "name": "tmp-dbg/services/oDataServices2.js"
+        },
+        {
+            "name": "tmp-dbg/services/oDataServices3.js"
+        },
+        {
+            "name": "tmp-dbg/utils/MessageBoxHelper.js"
+        },
+        {
+            "name": "utils/MessageBoxHelper-dbg.js",
+            "isDebug": true
+        },
+        {
+            "name": "utils/MessageBoxHelper.js"
+        },
+        {
+            "name": "view/Main.view.xml"
+        }
+    ]
+}
